@@ -1,0 +1,132 @@
+{
+  "info": {
+    "_postman_id": "76fd01e8-e3b6-4a39-8b70-15fde500b478",
+    "name": "plannix",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "34272269"
+  },
+  "item": [
+    {
+      "name": "loginOTP",
+      "item": [
+        {
+          "name": "send-otp",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"name\": \"Abhijit Kumbhar\",\r\n  \"email\": \"abhi@gmail.com\",\r\n  \"mobile\": \"9730704028\",\r\n  \"password\": \"Abhi@123\"\r\n}\r\n",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://192.168.1.40:3000/auth/register/send-otp",
+              "protocol": "http",
+              "host": [
+                "192",
+                "168",
+                "1",
+                "40"
+              ],
+              "port": "3000",
+              "path": [
+                "auth",
+                "register",
+                "send-otp"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "verify-otp",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"mobile\": \"9730704028\",\r\n  \"otp\": \"5979\"\r\n}\r\n"
+            },
+            "url": {
+              "raw": "http://192.168.1.40:3000/auth/register/verify-otp",
+              "protocol": "http",
+              "host": [
+                "192",
+                "168",
+                "1",
+                "40"
+              ],
+              "port": "3000",
+              "path": [
+                "auth",
+                "register",
+                "verify-otp"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "login",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"mobile\": \"9730704028\",\r\n  \"password\": \"Abhi@123\"\r\n}\r\n"
+            },
+            "url": {
+              "raw": "http://192.168.1.40:3000/auth/login",
+              "protocol": "http",
+              "host": [
+                "192",
+                "168",
+                "1",
+                "40"
+              ],
+              "port": "3000",
+              "path": [
+                "auth",
+                "login"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    }
+  ],
+  "variable": [
+    {
+      "key": "baseURL",
+      "value": "",
+      "type": "default"
+    },
+    {
+      "key": "ipURL",
+      "value": "",
+      "type": "default"
+    },
+    {
+      "key": "newIP_URL",
+      "value": "",
+      "type": "default"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "info": {
+    "_postman_id": "e5b8a5b0-371a-4a46-b62c-4d7e0fb761bc",
+    "name": "Plannix_Bookings_Details_API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "34272269"
+  },
+  "item": [
+    {
+      "name": "Booking_Details",
+      "item": [
+        {
+          "name": "http://192.168.1.40:3000/api/guest/bookings",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "eyJhbGciOiJkaXIiLCJlbmMiOiJBMjU2R0NNIn0..9SL7R_RYRZdVPFE3.X0EycrLTazRUjOnWUo0qsew1nQJ-2YvhGBlfVdw8yEUJTf4q.TZIhG3kJF945IKHwF5v_BQ",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://192.168.1.40:3000/guest/bookings?type=all",
+              "protocol": "http",
+              "host": [
+                "192",
+                "168",
+                "1",
+                "40"
+              ],
+              "port": "3000",
+              "path": [
+                "guest",
+                "bookings"
+              ],
+              "query": [
+                {
+                  "key": "type",
+                  "value": "past",
+                  "type": "text",
+                  "disabled": true
+                },
+                {
+                  "key": "type",
+                  "value": "upcoming",
+                  "type": "text",
+                  "disabled": true
+                },
+                {
+                  "key": "type",
+                  "value": "refund",
+                  "type": "text",
+                  "disabled": true
+                },
+                {
+                  "key": "type",
+                  "value": "all",
+                  "type": "text"
+                },
+                {
+                  "key": "type",
+                  "value": "active",
+                  "disabled": true
+                }
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    }
+  ]
+}
